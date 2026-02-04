@@ -8,8 +8,7 @@
 ## 📝 Descripción del Proyecto
 Este proyecto aborda una problemática crítica de negocio en la **Tienda Aurelio**: la pérdida de ingresos debido a la baja tasa de retención de clientes. A través de un ecosistema que combina **Data Engineering (Python)**, **Machine Learning** y **Business Intelligence (Power BI)**, se transformaron datos crudos en una estrategia de fidelización accionable.
 
-El objetivo principal es identificar por qué los clientes nuevos no regresan y optimizar los puntos de fricción en el sistema de cobro, especialmente durante la caída estacional de ventas detectada entre enero y abril.
-
+El objetivo principal es identificar por qué los clientes nuevos no regresan y optimizar los puntos de fricción en el sistema de cobro, especialmente durante la caída estacional de ventas.
 ---
 
 ## 🛠️ Componentes del Desarrollo
